@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zoom Caption Translator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>Zoom Translator</h1>
+        <p class="subtitle">Legendas do Zoom em português</p>
+      </header>
+
+      <label class="toggle">
+        <input id="enabled" type="checkbox" />
+        <span>Tradução ativa</span>
+      </label>
+
+      <section class="status-card">
+        <div class="status-label">Status</div>
+        <div id="status-state">Verificando…</div>
+        <div id="status-detail" class="detail"></div>
+      </section>
+
+      <button id="open-options" type="button">Configurações</button>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

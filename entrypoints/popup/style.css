@@ -1,0 +1,82 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #10141f;
+  color: #f4f6fb;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #9aa3b8;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.status-card {
+  padding: 12px;
+  border-radius: 10px;
+  background: #1a2133;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.status-label {
+  font-size: 11px;
+  color: #9aa3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+#status-state {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.detail {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #c5cbe0;
+  line-height: 1.4;
+  min-height: 1.4em;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #7c9cff;
+  color: #10141f;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}

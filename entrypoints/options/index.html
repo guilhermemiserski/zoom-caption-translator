@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Configurações — Zoom Caption Translator</title>
+    <meta name="manifest" content="{ open_in_tab: true }" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <h1>Zoom Caption Translator</h1>
+      <p class="lede" id="lede">
+        Tradução grátis no próprio Chrome, sem chave. A primeira vez pode baixar
+        o modelo de idioma (precisa do Chrome 138+).
+      </p>
+
+      <form id="settings-form">
+        <label>
+          Motor de tradução
+          <select id="provider">
+            <option value="chrome">Chrome (grátis, no dispositivo)</option>
+            <option value="openai">OpenAI (precisa de chave)</option>
+          </select>
+        </label>
+
+        <div id="openai-fields" class="openai-fields" hidden>
+          <label>
+            Chave da API OpenAI
+            <input id="apiKey" type="password" autocomplete="off" />
+          </label>
+
+          <label>
+            Modelo
+            <input id="model" type="text" placeholder="gpt-4o-mini" />
+          </label>
+        </div>
+
+        <div class="row">
+          <label>
+            Idioma de origem
+            <select id="sourceLanguage"></select>
+          </label>
+          <label>
+            Idioma de destino
+            <select id="targetLanguage"></select>
+          </label>
+        </div>
+
+        <button type="submit">Salvar</button>
+        <p id="save-status" class="save-status" role="status"></p>
+      </form>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
